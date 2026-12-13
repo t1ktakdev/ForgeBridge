@@ -22,10 +22,10 @@
   "components": [
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40hono/node-server@2.1.1",
+      "bom-ref": "pkg:npm/%40hono/node-server@2.1.11",
       "name": "@hono/node-server",
-      "version": "2.1.1",
-      "purl": "pkg:npm/%40hono/node-server@2.1.1",
+      "version": "2.1.11",
+      "purl": "pkg:npm/%40hono/node-server@2.1.11",
       "licenses": [
         {
           "expression": "MIT"
@@ -35,7 +35,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@hono/node-server/-/node-server-2.1.1.tgz"
+          "url": "https://registry.npmjs.org/@hono/node-server/-/node-server-2.1.11.tgz"
         }
       ]
     },
@@ -60,10 +60,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40modelcontextprotocol/sdk@1.30.0",
+      "bom-ref": "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
       "name": "@modelcontextprotocol/sdk",
-      "version": "1.30.0",
-      "purl": "pkg:npm/%40modelcontextprotocol/sdk@1.30.0",
+      "version": "1.32.2",
+      "purl": "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
       "licenses": [
         {
           "expression": "MIT"
@@ -73,7 +73,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@modelcontextprotocol/sdk/-/sdk-1.30.0.tgz"
+          "url": "https://registry.npmjs.org/@modelcontextprotocol/sdk/-/sdk-1.32.2.tgz"
         }
       ]
     },
@@ -155,10 +155,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/body-parser@2.3.0",
+      "bom-ref": "pkg:npm/body-parser@2.4.0",
       "name": "body-parser",
-      "version": "2.3.0",
-      "purl": "pkg:npm/body-parser@2.3.0",
+      "version": "2.4.0",
+      "purl": "pkg:npm/body-parser@2.4.0",
       "licenses": [
         {
           "expression": "MIT"
@@ -168,7 +168,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/body-parser/-/body-parser-2.3.0.tgz"
+          "url": "https://registry.npmjs.org/body-parser/-/body-parser-2.4.0.tgz"
         }
       ]
     },
@@ -345,10 +345,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/cross-spawn@7.0.6",
+      "bom-ref": "pkg:npm/cross-spawn@7.1.2",
       "name": "cross-spawn",
-      "version": "7.0.6",
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "version": "7.1.2",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
       "licenses": [
         {
           "expression": "MIT"
@@ -358,7 +358,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
+          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz"
         }
       ]
     },
@@ -668,10 +668,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/fast-uri@3.1.7",
+      "bom-ref": "pkg:npm/fast-uri@3.1.9",
       "name": "fast-uri",
-      "version": "3.1.7",
-      "purl": "pkg:npm/fast-uri@3.1.7",
+      "version": "3.1.9",
+      "purl": "pkg:npm/fast-uri@3.1.9",
       "licenses": [
         {
           "expression": "BSD-3-Clause"
@@ -681,7 +681,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.7.tgz"
+          "url": "https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz"
         }
       ]
     },
@@ -858,10 +858,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/hono@4.13.7",
+      "bom-ref": "pkg:npm/hono@4.13.24",
       "name": "hono",
-      "version": "4.13.7",
-      "purl": "pkg:npm/hono@4.13.7",
+      "version": "4.13.24",
+      "purl": "pkg:npm/hono@4.13.24",
       "licenses": [
         {
           "expression": "MIT"
@@ -871,7 +871,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/hono/-/hono-4.13.7.tgz"
+          "url": "https://registry.npmjs.org/hono/-/hono-4.13.24.tgz"
         }
       ]
     },
@@ -934,10 +934,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/ip-address@10.7.0",
+      "bom-ref": "pkg:npm/ip-address@10.7.7",
       "name": "ip-address",
-      "version": "10.7.0",
-      "purl": "pkg:npm/ip-address@10.7.0",
+      "version": "10.7.7",
+      "purl": "pkg:npm/ip-address@10.7.7",
       "licenses": [
         {
           "expression": "MIT"
@@ -947,7 +947,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/ip-address/-/ip-address-10.7.0.tgz"
+          "url": "https://registry.npmjs.org/ip-address/-/ip-address-10.7.7.tgz"
         }
       ]
     },
@@ -1428,10 +1428,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/proxy-addr@2.0.7",
+      "bom-ref": "pkg:npm/proxy-addr@2.0.8",
       "name": "proxy-addr",
-      "version": "2.0.7",
-      "purl": "pkg:npm/proxy-addr@2.0.7",
+      "version": "2.0.8",
+      "purl": "pkg:npm/proxy-addr@2.0.8",
       "licenses": [
         {
           "expression": "MIT"
@@ -1441,16 +1441,16 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz"
+          "url": "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.8.tgz"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/qs@6.16.0",
+      "bom-ref": "pkg:npm/qs@6.17.2",
       "name": "qs",
-      "version": "6.16.0",
-      "purl": "pkg:npm/qs@6.16.0",
+      "version": "6.17.2",
+      "purl": "pkg:npm/qs@6.17.2",
       "licenses": [
         {
           "expression": "BSD-3-Clause"
@@ -1460,7 +1460,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/qs/-/qs-6.16.0.tgz"
+          "url": "https://registry.npmjs.org/qs/-/qs-6.17.2.tgz"
         }
       ]
     },
@@ -1884,10 +1884,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/zod@4.6.5",
+      "bom-ref": "pkg:npm/zod@4.6.7",
       "name": "zod",
-      "version": "4.6.5",
-      "purl": "pkg:npm/zod@4.6.5",
+      "version": "4.6.7",
+      "purl": "pkg:npm/zod@4.6.7",
       "licenses": [
         {
           "expression": "MIT"
@@ -1897,7 +1897,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/zod/-/zod-4.6.5.tgz"
+          "url": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz"
         }
       ]
     }
@@ -1907,47 +1907,47 @@
       "ref": "pkg:npm/forgebridge@0.1.0-alpha.4",
       "dependsOn": [
         "pkg:npm/%40modelcontextprotocol/ext-apps@1.7.5",
-        "pkg:npm/%40modelcontextprotocol/sdk@1.30.0",
+        "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
         "pkg:npm/diff@9.0.0",
         "pkg:npm/node-pty@1.1.0",
         "pkg:npm/playwright@1.63.0",
-        "pkg:npm/zod@4.6.5"
+        "pkg:npm/zod@4.6.7"
       ]
     },
     {
-      "ref": "pkg:npm/%40hono/node-server@2.1.1",
+      "ref": "pkg:npm/%40hono/node-server@2.1.11",
       "dependsOn": [
-        "pkg:npm/hono@4.13.7"
+        "pkg:npm/hono@4.13.24"
       ]
     },
     {
       "ref": "pkg:npm/%40modelcontextprotocol/ext-apps@1.7.5",
       "dependsOn": [
-        "pkg:npm/%40modelcontextprotocol/sdk@1.30.0",
+        "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
         "pkg:npm/%40standard-schema/spec@1.1.0",
-        "pkg:npm/zod@4.6.5"
+        "pkg:npm/zod@4.6.7"
       ]
     },
     {
-      "ref": "pkg:npm/%40modelcontextprotocol/sdk@1.30.0",
+      "ref": "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
       "dependsOn": [
-        "pkg:npm/%40hono/node-server@2.1.1",
+        "pkg:npm/%40hono/node-server@2.1.11",
         "pkg:npm/ajv-formats@3.0.1",
         "pkg:npm/ajv@8.20.0",
         "pkg:npm/content-type@1.0.5",
         "pkg:npm/cors@2.8.6",
-        "pkg:npm/cross-spawn@7.0.6",
+        "pkg:npm/cross-spawn@7.1.2",
         "pkg:npm/eventsource-parser@3.1.1",
         "pkg:npm/eventsource@3.0.7",
         "pkg:npm/express-rate-limit@8.7.0",
         "pkg:npm/express@5.2.1",
-        "pkg:npm/hono@4.13.7",
+        "pkg:npm/hono@4.13.24",
         "pkg:npm/jose@6.2.12",
         "pkg:npm/json-schema-typed@8.0.2",
         "pkg:npm/pkce-challenge@5.0.1",
         "pkg:npm/raw-body@3.0.2",
         "pkg:npm/zod-to-json-schema@3.25.2",
-        "pkg:npm/zod@4.6.5"
+        "pkg:npm/zod@4.6.7"
       ]
     },
     {
@@ -1971,13 +1971,13 @@
       "ref": "pkg:npm/ajv@8.20.0",
       "dependsOn": [
         "pkg:npm/fast-deep-equal@3.1.3",
-        "pkg:npm/fast-uri@3.1.7",
+        "pkg:npm/fast-uri@3.1.9",
         "pkg:npm/json-schema-traverse@1.0.0",
         "pkg:npm/require-from-string@2.0.2"
       ]
     },
     {
-      "ref": "pkg:npm/body-parser@2.3.0",
+      "ref": "pkg:npm/body-parser@2.4.0",
       "dependsOn": [
         "pkg:npm/bytes@3.1.2",
         "pkg:npm/content-type@2.1.0",
@@ -1985,7 +1985,7 @@
         "pkg:npm/http-errors@2.0.1",
         "pkg:npm/iconv-lite@0.7.3",
         "pkg:npm/on-finished@2.4.1",
-        "pkg:npm/qs@6.16.0",
+        "pkg:npm/qs@6.17.2",
         "pkg:npm/raw-body@3.0.2",
         "pkg:npm/type-is@2.1.0"
       ]
@@ -2036,7 +2036,7 @@
       ]
     },
     {
-      "ref": "pkg:npm/cross-spawn@7.0.6",
+      "ref": "pkg:npm/cross-spawn@7.1.2",
       "dependsOn": [
         "pkg:npm/path-key@3.1.1",
         "pkg:npm/shebang-command@2.0.0",
@@ -2110,14 +2110,14 @@
       "dependsOn": [
         "pkg:npm/debug@4.4.3",
         "pkg:npm/express@5.2.1",
-        "pkg:npm/ip-address@10.7.0"
+        "pkg:npm/ip-address@10.7.7"
       ]
     },
     {
       "ref": "pkg:npm/express@5.2.1",
       "dependsOn": [
         "pkg:npm/accepts@2.0.0",
-        "pkg:npm/body-parser@2.3.0",
+        "pkg:npm/body-parser@2.4.0",
         "pkg:npm/content-disposition@1.1.0",
         "pkg:npm/content-type@1.0.5",
         "pkg:npm/cookie-signature@1.2.2",
@@ -2135,8 +2135,8 @@
         "pkg:npm/on-finished@2.4.1",
         "pkg:npm/once@1.4.0",
         "pkg:npm/parseurl@1.3.3",
-        "pkg:npm/proxy-addr@2.0.7",
-        "pkg:npm/qs@6.16.0",
+        "pkg:npm/proxy-addr@2.0.8",
+        "pkg:npm/qs@6.17.2",
         "pkg:npm/range-parser@1.3.0",
         "pkg:npm/router@2.2.0",
         "pkg:npm/send@1.2.1",
@@ -2151,7 +2151,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/fast-uri@3.1.7",
+      "ref": "pkg:npm/fast-uri@3.1.9",
       "dependsOn": []
     },
     {
@@ -2214,7 +2214,7 @@
       ]
     },
     {
-      "ref": "pkg:npm/hono@4.13.7",
+      "ref": "pkg:npm/hono@4.13.24",
       "dependsOn": []
     },
     {
@@ -2238,7 +2238,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/ip-address@10.7.0",
+      "ref": "pkg:npm/ip-address@10.7.7",
       "dependsOn": []
     },
     {
@@ -2354,14 +2354,14 @@
       ]
     },
     {
-      "ref": "pkg:npm/proxy-addr@2.0.7",
+      "ref": "pkg:npm/proxy-addr@2.0.8",
       "dependsOn": [
         "pkg:npm/forwarded@0.2.0",
         "pkg:npm/ipaddr.js@1.9.1"
       ]
     },
     {
-      "ref": "pkg:npm/qs@6.16.0",
+      "ref": "pkg:npm/qs@6.17.2",
       "dependsOn": [
         "pkg:npm/es-define-property@1.0.1",
         "pkg:npm/side-channel@1.1.1"
@@ -2510,11 +2510,11 @@
     {
       "ref": "pkg:npm/zod-to-json-schema@3.25.2",
       "dependsOn": [
-        "pkg:npm/zod@4.6.5"
+        "pkg:npm/zod@4.6.7"
       ]
     },
     {
-      "ref": "pkg:npm/zod@4.6.5",
+      "ref": "pkg:npm/zod@4.6.7",
       "dependsOn": []
     }
   ]

@@ -4,7 +4,9 @@ All notable changes are recorded here. ForgeBridge follows Semantic Versioning a
 
 ## [Unreleased]
 
-No changes yet.
+- Mask longer registered labels before contained labels, independent of registration order.
+- Treat only the first assignment delimiter as the boundary between a label and its value.
+- Refresh the MCP SDK, Zod and their production dependency tree. Regenerate the CycloneDX SBOM.
 
 ## [0.1.0-alpha.4] - 2026-09-21
 
