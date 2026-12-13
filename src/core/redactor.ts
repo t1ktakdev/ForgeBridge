@@ -37,7 +37,10 @@ export class Redactor {
   readonly #exactSecrets: string[];
 
   constructor(exactSecrets: Iterable<string> = []) {
-    this.#exactSecrets = [...exactSecrets].filter((secret) => secret.length >= 5);
+    // Mask the most specific registered strings first, independent of registration order.
+    this.#exactSecrets = [...new Set(exactSecrets)]
+      .filter((secret) => secret.length >= 5)
+      .sort((a, b) => b.length - a.length);
   }
 
   redactText(input: string): RedactionResult<string> {
@@ -56,7 +59,8 @@ export class Redactor {
       rule.expression.lastIndex = 0;
       value = value.replace(rule.expression, (match) => {
         if (rule.id === 'assignment') {
-          const separatorIndex = Math.max(match.indexOf('='), match.indexOf(':'));
+          // Only the first delimiter belongs to the label; the value may contain more.
+          const separatorIndex = match.search(/[=:]/);
           const assignedValue = match
             .slice(separatorIndex + 1)
             .trim()
